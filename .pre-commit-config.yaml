@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: keyguard
+        name: KeyGuard staged secret scan
+        entry: python hook.py
+        language: system
+        pass_filenames: false
+        always_run: true
